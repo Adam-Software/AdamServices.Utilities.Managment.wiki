@@ -1,4 +1,4 @@
-## Naming rules for projects and their repositories
+### Projects objectives depending on the naming space
 
 **AdamServices.*** - projects that contain a running service that is part of a system of services
 
