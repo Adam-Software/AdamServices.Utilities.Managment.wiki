@@ -2,7 +2,7 @@
 
 **AdamServices.*** - projects that contain a running service that is part of a system of services
 
-**AdamServices.Utilities.** - Projects for automating the maintenance of a service system
+**AdamServices.Utilities.*** - Projects for automating the maintenance of a service system
 
 **Services.Extensions.*** - projects that do not contain services, but are part of a system of services. Such projects are designed to manage or automate template actions, such as creating service files, etc. Such projects may also contain data types that are universal for all service projects. Distribution model - nugget packages
 
