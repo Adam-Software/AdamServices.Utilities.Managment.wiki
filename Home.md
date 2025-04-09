@@ -1,5 +1,3 @@
-Services Home
-
 ### About topics
 
 Use the `adamservices` topic to quickly search for all adam services system projects.
