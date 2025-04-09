@@ -7,3 +7,4 @@ Use the [`adamservices-extensions`](https://github.com/topics/adamservices-exten
 ### Other page
 
 * [Naming rules for projects and their repositories](https://github.com/Adam-Software/Services.Managment/wiki/Naming-rules-for-projects-and-their-repositories)
+* [Repository file for the list of repositories](https://github.com/Adam-Software/AdamServices.Utilities.Managment/wiki/Repository-file-for-the-list-of-repositories)
