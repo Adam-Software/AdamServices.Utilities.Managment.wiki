@@ -7,7 +7,7 @@ Use the [`adamservices-extensions`](https://github.com/topics/adamservices-exten
 ### Version format and tag format
 * For `adamservices-services` version format X.X.X.X Tag format v.X.X.X.X
 * For `adamservices-utilities` version format X.X.X. Tag format v.X.X.X
-* For `adamservices-extensions` and nuget package. Version format X.X.X. Tag format v.X.X.X
+* For `adamservices-extensions` and nuget package version format X.X.X. Tag format v.X.X.X
 
 
 
